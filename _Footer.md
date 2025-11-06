@@ -1,4 +1,4 @@
-# 🏥 «Название Вашей Поликлиники» — Информационная Система
+# 🏥 «Поликлиника ФГБУЗ КБ №50» — Информационная Система
 
 [![Status](https://img.shields.io/badge/Status-In%20Development-orange)](https://github.com/your_username/your_repo_name)
 [![License](https://img.shields.io/badge/License-MIT-blue)](https://github.com/your_username/your_repo_name/blob/main/LICENSE)
