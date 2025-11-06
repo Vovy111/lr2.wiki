@@ -41,22 +41,3 @@
 
 ---
 
-## 🛠️ Технологический стек
-
-* **Бэкенд:** Python, Django, Django REST Framework
-* **Фронтенд:** HTML5, CSS3, JavaScript, Bootstrap 5
-* **База данных:** PostgreSQL
-* **Кэширование:** Redis
-* **Асинхронные задачи:** Celery
-* **Деплой:** Docker, Nginx, Gunicorn
-
----
-
-## 📦 Быстрый старт
-
-Чтобы запустить проект локально, выполните следующие шаги:
-
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com/your_username/your_repo_name.git
-   cd your_repo_name
