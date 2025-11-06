@@ -1,0 +1,2 @@
+Welcome to the lr2 wiki!
+[Figma Project](https://www.figma.com/design/s3RO8TDsy48Ir2fJSr1D5y/%D0%9F%D0%BE%D0%BB%D0%B8%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0-%D0%A4%D0%93%D0%91%D0%A3%D0%97-%D0%9A%D0%91-%E2%84%9650--Community---Copy-?node-id=281-460&t=yoTINtIrzOAGqVrA-1)
